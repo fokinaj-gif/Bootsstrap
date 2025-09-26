@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meist</title>
+  <!--Bootstrap CSS-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!--Bootstrap ikoonid-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!--minu CSS-->
+  <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+  <!-- Navigatsioon --->
+  <nav class="navbar navbar-expand-lg bg-dark py-3 fixed-top" data-bs-theme="dark">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <a class="navbar-brand me-5" href="#">Bootstrap 5</a>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Naised</a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Kingad</a></li>
+              <div class="dropdown-divider"></div>
+              <li><a class="dropdown-item" href="#">Saapad</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Mehed</a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Kingad</a></li>
+              <div class="dropdown-divider"></div>
+              <li><a class="dropdown-item" href="#">Saapad</a></li>
+            </ul>
+          </li>
+           <!--Link lehele "Meist" -->
+          <li class="nav-item">
+    <a class="nav-link" href="meist.html">Meist</a>
+  </li>
+        </ul>
+           <!--Otsi vorm -->
+        <form class="d-flex me-1">
+          <div class="input-group">
+            <div class="input-group-text"><span class="bi bi-search mb-2"></span></div>
+            <input class="form-control" type="search" placeholder="Otsi" aria-label="Search">
+          </div>
+        </form>
+      </div>
+      <div class="float-end">
+      
+	  <!--Login ikoon-->
+        <button class="btn btn-link text-light" type="submit"><span class="bi bi-person"></span></button>
+      
+	  <!--Ostukorvi ikoon-->
+        <a class="btn btn-primary" href="ostukorv.html" type="submit"><span class="bi bi-cart3"></span></button></a>
+      </div>
+    </div>
+   </nav>     
+  <!-- Bio -->
+  <main class="container my-5">
+    <h1 class="mb-4">Meist</h1>
+    <div class="row g-4">
+      <div class="col-12 col-lg-8">
+        <div class="card border-0">
+          <div class="card-body">
+            <h2 class="h4">Ajalugu</h2>
+            <p>Meie jalanõud on loodud kaasaegses ja puhtas stiilis.</p>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <i class="bi bi-hammer"></i> <h6 class="mt-2">Töökoda</h6>
+              </div>
+              <div class="col-md-6">
+                <i class="bi bi-pencil"></i> <h6 class="mt-2">Loomise detailid</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mt-4 border-0">
+          <div class="card-body">
+            <h2 class="h4">Materjalid ja standardid</h2>
+            <!-- Uued elemendid, tabel -->
+            <div class="table-responsive">
+              <table class="table table-borderless">
+                <thead>
+                  <tr><th>Materjal</th><th>Omadused</th><th>Hooldus</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Nahk</td><td>Hingav, vastupidav</td><td>Hooldada kreemi ja kaitsevahendiga</td></tr>
+                  <tr><td>Tald (kumm)</td><td>Paindlik, libisemiskindel</td><td>Pesta niiske lapiga, kuivatada toatemperatuuril</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small text-muted mb-0">Rohkem infot leiate tootelehe jaotisest „Hooldus“..</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-4">
+        <div class="card border-0">
+          <div class="card-body">
+            <h2 class="h5">Kiirlingid</h2>
+            <!-- Uus element, list group -->
+            <div class="list-group">
+              <a href="index.html" class="list-group-item list-group-item-action"><i class="bi bi-house me-2"></i>Avaleht</a>
+              <a href="product.html" class="list-group-item list-group-item-action"><i class="bi bi-gem me-2"></i>Toode</a>
+              <a href="ostukorv.html" class="list-group-item list-group-item-action"><i class="bi bi-cart3 me-2"></i>Ostukorv</a>
+              <a href="about.html" class="list-group-item list-group-item-action active"><i class="bi bi-info-circle me-2"></i>Meist</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mt-4 border-0">
+          <div class="card-body">
+            <h2 class="h5">Auhinnad</h2>
+            <p class="mb-0">Võitja <span class="badge bg-success">2021</span> Design Craft Awards.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+<footer class="bg-dark text-light py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Kontaktid -->
+      <div class="col-12 col-md-6 text-md-start text-center">
+        <p class="mb-1">+732 555 5555</p>
+        <p class="mb-1">info@saapad.ee</p>
+        <p class="mb-0 small">© 2025 Saapad</p>
+      </div>
+
+      <!-- Meedia -->
+      <div class="col-12 col-md-6">
+        <div class="d-flex justify-content-md-end justify-content-center gap-4 fs-3">
+          <a href="https://instagram.com" class="text-light" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://facebook.com" class="text-light" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a href="https://youtube.com" class="text-light" target="_blank"><i class="bi bi-youtube"></i></a>
+          <a href="https://twitter.com" class="text-light" target="_blank"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  <!--Popper.js-->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  
+  <!--Bootstrap.js-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+    integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+    crossorigin="anonymous"></script>
+</body>
+</html>

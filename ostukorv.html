@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="et">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bootstrapi juhend">
+  <meta name="author" content="">
+  <title>Bootstrap 5 juhend</title>
+  <!--Bootstrap CSS-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!--Bootstrap ikoonid-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!--minu CSS-->
+  <link rel="stylesheet" href="custom.css">
+  
+</head>
+
+<body>
+  <!-- Navigatsioon --->
+  <nav class="navbar navbar-expand-lg bg-dark py-3 fixed-top" data-bs-theme="dark">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <a class="navbar-brand me-5" href="#">Bootstrap 5</a>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Naised</a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Kingad</a></li>
+              <div class="dropdown-divider"></div>
+              <li><a class="dropdown-item" href="#">Saapad</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Mehed</a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Kingad</a></li>
+              <div class="dropdown-divider"></div>
+              <li><a class="dropdown-item" href="#">Saapad</a></li>
+            </ul>
+          </li>
+          <!--Link lehele "Meist" -->
+          <li class="nav-item">
+    <a class="nav-link" href="meist.html">Meist</a>
+  </li>
+        </ul>
+        
+		<!--Otsi vorm -->
+        <form class="d-flex me-1">
+          <div class="input-group">
+            <div class="input-group-text"><span class="bi bi-search mb-2"></span></div>
+            <input class="form-control" type="search" placeholder="Otsi" aria-label="Search">
+          </div>
+        </form>
+      </div>
+      <div class="float-end">
+       
+	   <!--Login ikoon-->
+        <button class="btn btn-link text-light" type="submit"><span class="bi bi-person"></span></button>
+       
+	   <!--Ostukorvi ikoon-->
+        <a class="btn btn-primary" href="ostukorv.html" type="submit"><span class="bi bi-cart3"></span></button></a>
+      </div>
+    </div>
+  </nav>
+  <section>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 d-flex align-items-start flex-column">
+          <div class="mb-auto p-2">
+            <h4>Teie ostukorv</h4>
+          </div>
+          <div class="mb-auto p-2 row">
+            <div class="col-lg-6">
+              <img src="stephan-seeber-NzAfGi8XuA4-unsplash.jpg" width="100%">
+            </div>
+			<div class="col-lg-3">
+              <p>199 &#8364;</p>
+              <p>Ilusad saapad</p>
+              <select class="form-select">
+                <option>0</option>
+                <option selected="selected">1</option>
+                <option>2</option>
+                <option>3</option>
+              </select>
+              <br />
+            </div>
+          </div>
+          <div class="p-2">
+            <p>Tarne: tasuta</span></p>
+            <p>Kokku: 199 &#8364;</span></p>
+          </div>
+          <div class="p-2 mx-auto">
+            <a href="#" class="btn btn-primary btn-lg mb-3">Maksma</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <!--Tee ise: korrasta (lisa) ostukorvi vormi nii, et sellel oleks väljad kasutaja andmete jaoks, makse ja tarneviisi valik ning ostukorv oleks kujundatud järgides kasutajaliidese disaini põhimõtteid.-->
+        <div id="checkout" class="card border-0">
+        <div class="card-body">
+          <h3 class="h6 mb-3">Tellija andmed</h3>
+          <form class="needs-validation" novalidate>
+            <div class="row g-2">
+              <div class="col-12 col-sm-6">
+                <label class="form-label">Eesnimi</label>
+                <input type="text" class="form-control" required>
+                <div class="invalid-feedback">Palun sisestage eesnimi.</div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <label class="form-label">Perekonnanimi</label>
+                <input type="text" class="form-control" required>
+                <div class="invalid-feedback">Palun sisestage perekonnanimi.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label">E-post</label>
+                <input type="email" class="form-control" required>
+                <div class="invalid-feedback">Palun sisestage korrektne e-post.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Telefon</label>
+                <input type="tel" class="form-control" required>
+                <div class="invalid-feedback">Palun sisestage telefon.</div>
+              </div>
+            </div>
+
+            <hr class="my-3">
+
+            <h3 class="h6 mb-2">Tarneviis</h3>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="delivery" id="parcel" checked>
+              <label class="form-check-label" for="parcel">Pakiautomaat (Omniva/Itella)</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" name="delivery" id="courier">
+              <label class="form-check-label" for="courier">Kuller</label>
+            </div>
+
+            <div class="mb-2">
+              <label class="form-label">Aadress (vajadusel)</label>
+              <input type="text" class="form-control" placeholder="Tänav, maja, korter">
+            </div>
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <input type="text" class="form-control" placeholder="Linn">
+              </div>
+              <div class="col-6">
+                <input type="text" class="form-control" placeholder="Indeks">
+              </div>
+            </div>
+
+            <h3 class="h6 mb-2">Makseviis</h3>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="payment" id="card" checked>
+              <label class="form-check-label" for="card"><i class="bi bi-credit-card me-1"></i>Kaardimakse</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="payment" id="bank">
+              <label class="form-check-label" for="bank"><i class="bi bi-bank me-1"></i>Pangalingid <img src="seb_logo.png" alt="SEB" style="height:25px;" class="ms-2"> <img src="Swedbank_logo.png" alt="Swedbank" style="height:10px;" class="ms-2"></label>
+            </div>
+
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="radio" name="payment" id="invoice">
+              <label class="form-check-label" for="invoice"><i class="bi bi-file-text me-1"></i>Arve e-postile</label>
+            </div>
+
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" id="terms" required>
+              <label class="form-check-label" for="terms">Nõustun tingimustega</label>
+              <div class="invalid-feedback">Nõustuge tingimustega.</div>
+            </div></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!--Tee ise: kujunda siia korrektne jalus - lisa kontaktid ja sotsiaalvõrgustike lingid ikoonidega.-->
+ <footer class="bg-dark text-light py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Kontaktid -->
+      <div class="col-12 col-md-6 text-md-start text-center">
+        <p class="mb-1">+732 555 5555</p>
+        <p class="mb-1">info@saapad.ee</p>
+        <p class="mb-0 small">© 2025 Saapad</p>
+      </div>
+
+      <!-- Meedia -->
+      <div class="col-12 col-md-6">
+        <div class="d-flex justify-content-md-end justify-content-center gap-4 fs-3">
+          <a href="https://instagram.com" class="text-light" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://facebook.com" class="text-light" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a href="https://youtube.com" class="text-light" target="_blank"><i class="bi bi-youtube"></i></a>
+          <a href="https://twitter.com" class="text-light" target="_blank"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  
+  <!--Popper.js-->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+	
+  <!--Bootstrap.js-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+    integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
